@@ -1,0 +1,12 @@
+process.env.NODE_ENV = "development";
+process.env.PUBLIC_BASE_URL ??= "https://test.example.com";
+process.env.DATABASE_URL ??= "postgresql://test:test@localhost:5432/test";
+process.env.REDIS_URL ??= "redis://localhost:6379";
+process.env.SELLDONE_SHOP_ID ??= "shop_test";
+process.env.SELLDONE_API_KEY ??= "sd_test";
+process.env.SELLDONE_WEBHOOK_SECRET ??= "a".repeat(32);
+process.env.PROVIDER ??= "bitpay";
+process.env.PROVIDER_API_BASE ??= "https://test.bitpay.com";
+process.env.PROVIDER_API_KEY ??= "bp_test";
+process.env.PROVIDER_WEBHOOK_SECRET ??= "b".repeat(32);
+process.env.PAYMENTS_ENABLED ??= "true";
